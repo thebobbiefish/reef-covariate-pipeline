@@ -1,6 +1,6 @@
 # Matching ocean and human covariates to reef surveys
 
-I am a quantitative ecologist. For my master's thesis at the University of Hawaiʻi at Hilo I worked with NOAA Coral Reef Ecosystem Program diver surveys of reef fishes. A survey tells me whether we counted a fish. It does not, by itself, tell me whether the water that morning was rough, cold, green, or next to a city. I want those conditions as their own columns before I fit a model.
+A survey tells me whether we counted a fish. It does not, by itself, tell me whether the water that morning was rough, cold, green, or next to a city. I want those conditions as their own columns before I fit a model.
 
 Occupancy is the chance a species is present at a site. Detection is the chance we record it when it is present. Swell, wind, and tide sit with detection: they change what a diver can see on that visit. Temperature, chlorophyll, and nearby human population sit with occupancy: they are closer to habitat and to how much fishing a place gets. If I leave them out, a rough day can look like an empty reef, and a town next door can look like a habitat effect.
 
