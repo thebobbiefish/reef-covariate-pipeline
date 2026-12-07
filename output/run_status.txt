@@ -1,0 +1,9 @@
+Synthetic covariate demo
+Site IDs, dates, and coordinates are made up.
+rows: 8
+sst: fetch=live; values=8 of 8
+chlorophyll: fetch=live; values=8 of 8
+tide_height_10am: fetch=live; values=8 of 8
+wind: fetch=live; values=8 of 8
+significant_wave_height: fetch=live; values=8 of 8
+pop_20km: fetch=live; values=8 of 8
