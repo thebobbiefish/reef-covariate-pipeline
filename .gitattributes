@@ -1,0 +1,5 @@
+*.R text eol=crlf
+*.py text eol=crlf
+*.md text eol=crlf
+*.txt text eol=crlf
+*.csv text eol=crlf
